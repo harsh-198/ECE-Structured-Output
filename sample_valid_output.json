@@ -1,0 +1,21 @@
+{
+  "subject": "VLSI Design",
+  "topic": "CMOS Inverter",
+  "academic_level": "Undergraduate ECE",
+  "sections": [
+    {
+      "heading": "Structure",
+      "content": "A CMOS inverter contains a PMOS pull-up transistor and an NMOS pull-down transistor."
+    },
+    {
+      "heading": "Working",
+      "content": "A low input turns the PMOS on and pulls the output high; a high input turns the NMOS on and pulls the output low."
+    }
+  ],
+  "key_equations": [],
+  "applications": [
+    "Digital logic circuits",
+    "VLSI systems"
+  ],
+  "summary": "A CMOS inverter is a NOT gate implemented using complementary PMOS and NMOS transistors."
+}
